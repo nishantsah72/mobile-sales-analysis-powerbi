@@ -13,7 +13,7 @@ The main objective is to transform raw sales data into meaningful insights that 
 - Data Visualization
 - Data Analysis
 
-## 📷 Dashboard Preview
+## 📸 Dashboard Preview
 
 ![Mobile Sales Dashboard](Images/dashboard-preview.png)
 
