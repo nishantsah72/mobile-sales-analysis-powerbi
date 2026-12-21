@@ -15,7 +15,7 @@ The main objective is to transform raw sales data into meaningful insights that 
 
 ## 📸 Dashboard Preview
 
-![Mobile Sales Dashboard](Images/dashboard-preview.png)
+![Mobile Sales Dashboard](./dashboard-preview.png)
 
 ## 📈 Key Performance Indicators (KPIs)
 
